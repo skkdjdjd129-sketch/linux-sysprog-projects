@@ -16,9 +16,9 @@ int main(int argc, char* argv[]){
     }
 
     char buf[8192];
-    ssize_t total_read = 0;
-    ssize_t word_counter = 0;
-    ssize_t line_counter = 0;
+    size_t total_read = 0;
+    size_t word_counter = 0;
+    size_t line_counter = 0;
     int flag = 0;
 
     while(1){
@@ -47,7 +47,7 @@ int main(int argc, char* argv[]){
 
     if(flag) word_counter++;
 
-    printf("%zd %zd %zd %s\n", line_counter, word_counter, total_read, argv[1]);
+    printf("%zu %zu %zu %s\n", line_counter, word_counter, total_read, argv[1]);
 
     return 0;
 }
